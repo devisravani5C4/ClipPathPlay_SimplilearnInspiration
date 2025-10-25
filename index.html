@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clip-Path Maker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="left-panel">
+    <h1>Clip-Path Play</h1>
+    <input type="file" id="imageInput" accept="image/*" />
+    <div class="preview" id="previewBox">
+      <div class="shapeWrapper" id="shapeWrapper">
+        <img id="previewImage" alt="Preview" />
+      </div>
+      <div id="handlesContainer"></div>
+    </div>
+    <button id="applyBtn">Apply Shape</button>
+    <div class="code-box" id="cssCode">clip-path: none;</div>
+  </div>
+
+  <div class="right-panel" id="shapePanel">
+    <!-- Shapes will be loaded dynamically from JS -->
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
